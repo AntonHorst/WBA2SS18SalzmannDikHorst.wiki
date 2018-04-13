@@ -6,6 +6,8 @@ Er kann außerdem interessante Statistiken anzeigen lassen und mit anderen Nutze
 Er kann Leute anschreiben, kennen lernen, sich mit ihnen austauschen und gemeinsame Konzertbesuche über die Anwendung planen. Dies ermöglicht es Stefan seine Leidenschaft zu vertiefen, neue Freunde kennen zu lernen und die Musikwelt besser kennen zu lernen.
 
 
+
+
 * Der Dienstgeber bekommt die zu erfassenden und durchsuchenden Daten von einer externen API und einer eigenen Datenbank zur Verfügung.
 * Der Dienstgeber nimmt die Anfrage des Dienstnutzers entgegen.
 * Der Dienstgeber verarbeitet die Anfrage des Dienstnutzers.
