@@ -17,3 +17,5 @@ Er kann Leute anschreiben, kennen lernen, sich mit ihnen austauschen und gemeins
 * Der Dienstnutzer zeigt die vom Dienstgeber erlangten Daten entsprechend an.
 * Der Dienstnutzer verarbeitet die vom Dienstgeber erlangten Daten weiter.
 * Der Dienstnutzer aktualisiert die, sofern vom Anwendungsnutzer erfragt.
+
+![Domänenmodell](https://github.com/AntonHorst/WBA2SS18SalzmannDikHorst/blob/master/Assets/Domänenmodell.png?raw=true)
