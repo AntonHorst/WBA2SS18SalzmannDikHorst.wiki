@@ -15,4 +15,4 @@ Mit der Anwendung könnte Stefan endlich einfacher Leute kennen lernen und etwas
 * Der Dienstnutzer verarbeitet die vom Dienstgeber erlangten Daten weiter.
 * Der Dienstnutzer aktualisiert die, sofern vom Anwendungsnutzer erfragt.
 
-![Domänenmodell](https://github.com/AntonHorst/WBA2SS18SalzmannDikHorst/blob/master/Assets/Domänenmodell.png?raw=true)
+![Domänenmodell](https://github.com/AntonHorst/WBA2SS18SalzmannDikHorst/blob/master/Assets/Domaenenmodellneu.png?raw=true?)
